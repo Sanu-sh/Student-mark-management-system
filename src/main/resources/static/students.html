@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarkWise | Student Records</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="css/pages.css" rel="stylesheet"></head>
+<body class="pg-body acc-view">
+<header class="pg-header"><div class="pg-wrap pg-header-row">
+<a class="pg-brand" href="/"><span class="pg-logo"><i class="bi bi-mortarboard-fill"></i></span><span><b>MarkWise</b><small>STUDENT PERFORMANCE PORTAL</small></span></a>
+<nav class="pg-nav"><a class="pg-link" href="/"><i class="bi bi-grid-1x2-fill"></i><span>Dashboard</span></a><a class="pg-link" href="/add.html"><i class="bi bi-person-plus-fill"></i><span>Add</span></a><a class="pg-link active" href="/students.html"><i class="bi bi-people-fill"></i><span>View</span></a><a class="pg-link" href="/update.html"><i class="bi bi-pencil-square"></i><span>Update</span></a><a class="pg-link" href="/delete.html"><i class="bi bi-trash3-fill"></i><span>Delete</span></a><a class="pg-link" href="/reports.html"><i class="bi bi-bar-chart-fill"></i><span>Reports</span></a></nav>
+<div class="pg-user"><span class="pg-avatar">A</span><span class="pg-user-copy"><b>Administrator</b><small>Academic office</small></span><form action="/logout" method="post"><button class="btn btn-sm btn-outline-secondary" type="submit"><i class="bi bi-box-arrow-right me-1"></i>Logout</button></form></div>
+</div></header>
+<section class="pg-hero"><div class="pg-wrap">
+<div class="pg-crumb"><a href="/">Dashboard</a><i class="bi bi-chevron-right"></i><span>View Records</span></div>
+<div class="pg-hero-row"><span class="pg-hero-icon"><i class="bi bi-people-fill"></i></span><div><h1>Student Records</h1><p>Browse, search and filter all student examination records.</p></div></div>
+</div></section>
+<main class="pg-wrap pg-main"><div id="alertArea"></div><div id="deleteAlert"></div>
+<section class="pg-stats">
+<div class="pg-stat"><span class="pg-stat-icon s1"><i class="bi bi-journal-check"></i></span><div><small>Total records</small><strong id="totalCount">0</strong></div></div>
+<div class="pg-stat"><span class="pg-stat-icon s2"><i class="bi bi-graph-up-arrow"></i></span><div><small>Average marks</small><strong id="averageMarks">0%</strong></div></div>
+<div class="pg-stat"><span class="pg-stat-icon s3"><i class="bi bi-award"></i></span><div><small>Distinctions</small><strong id="distinctionCount">0</strong></div></div>
+<div class="pg-stat"><span class="pg-stat-icon s4"><i class="bi bi-check-circle"></i></span><div><small>Pass rate</small><strong id="passRate">0%</strong></div></div>
+</section>
+<section class="pg-card">
+<div class="pg-card-head"><div><div class="pg-kicker">ALL RECORDS</div><h2>Student records</h2><p>Search by name or subject and filter by performance level.</p></div><div class="pg-head-btns"><button class="btn btn-outline-primary" id="exportBtn"><i class="bi bi-download me-1"></i>Export CSV</button><a class="btn btn-primary" href="/add.html"><i class="bi bi-plus-lg me-1"></i>Add student</a></div></div>
+<div class="pg-toolbar"><div class="pg-search"><i class="bi bi-search"></i><input class="form-control" id="searchInput" placeholder="Search by student name or subject..." aria-label="Search"></div>
+<select class="form-select" id="gradeFilter" aria-label="Filter by performance level"><option value="">All performance levels</option><option value="Distinction">Distinction (75–100)</option><option value="First Class">First Class (60–74)</option><option value="Second Class">Second Class (50–59)</option><option value="Pass">Pass (35–49)</option><option value="Needs Improvement">Needs Improvement (0–34)</option></select>
+<button class="btn btn-light" id="resetFilters"><i class="bi bi-arrow-counterclockwise me-1"></i>Clear</button></div>
+<div class="table-responsive"><table class="table align-middle records-table"><thead><tr><th>ID</th><th>Student</th><th>Subject</th><th>Marks</th><th>Grade</th><th>Exam date</th><th>Actions</th></tr></thead><tbody id="marksTable"><tr><td colspan="7" class="text-center text-secondary py-4">Loading records...</td></tr></tbody></table></div>
+<div class="pg-table-foot"><span id="recordCount">0 records</span><span><i class="bi bi-info-circle me-1"></i>Records are synced with the application database</span></div>
+</section>
+</main>
+<footer class="pg-wrap pg-footer"><span>© 2026 MarkWise · Student Mark Management System</span><a href="/"><i class="bi bi-arrow-left"></i> Back to Dashboard</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/app.js"></script></body></html>
