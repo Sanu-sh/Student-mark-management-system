@@ -79,7 +79,11 @@ Example JSON:
 4. Open Delete Records and delete a test record.
 5. Open Reports and test threshold, subject and top-scorer reports.
 
-##Live Demo:genuine-dream-production-da2b590c.up.railway.app
+## 🚀 Live Demo
+
+**Click here to access the application:**
+
+[Student Mark Management System - Live Demo](https://genuine-dream-production-da2b590c.up.railway.app/)
 
 ## Project Output Screenshots
 
