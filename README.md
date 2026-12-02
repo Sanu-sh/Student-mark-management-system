@@ -78,3 +78,29 @@ Example JSON:
 3. Open Update Records and update one student's marks.
 4. Open Delete Records and delete a test record.
 5. Open Reports and test threshold, subject and top-scorer reports.
+
+## Project Output Screenshots
+
+### 1. Dashboard
+![Dashboard](Screenshots/Dashboard.png)
+
+### 2. Add Student Records
+![Add Student Records](Screenshots/Add.png)
+
+### 3. View Student Records
+![View Student Records](Screenshots/Student%20Records.png)
+
+### 4. Update Student Records
+![Update Student Records](Screenshots/Update.png)
+
+### 5. Delete Student Records
+![Delete Student Records](Screenshots/Delete.png)
+
+### 6. Marks-Wise Report
+![Marks-Wise Report](Screenshots/Marks-Wise-report.png)
+
+### 7. Subject-Wise Report
+![Subject-Wise Report](Screenshots/Subject-wise-report.png)
+
+### 8. Top Scorers Report
+![Top Scorers Report](Screenshots/Top-scores.png)
