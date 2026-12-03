@@ -12,7 +12,7 @@ A beginner-friendly full-stack mini project using Java 17, Spring Boot, Spring D
 - Search, grade filter and CSV export on View Records
 - H2 file database: records remain saved after restarting the application
 
-## Requirements
+## Requirements  
 - JDK 17 or later
 - Eclipse IDE with Spring Tools
 - Internet connection for the first Maven dependency download and Bootstrap CDN
@@ -87,7 +87,7 @@ Example JSON:
 
 ## Project Output Screenshots
 
-### 1. Dashboard
+### 1. Dashboard   
 ![Dashboard](Screenshots/Dashboard.png)
 
 ### 2. Add Student Records
